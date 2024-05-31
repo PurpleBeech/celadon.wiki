@@ -1,3 +1,3 @@
-[Jakarta MVC](Jakarta-MVC)
-
-[Thymeleaf](Thymeleaf)
+- [Jakarta MVC](Jakarta-MVC)
+- [Thymeleaf](Thymeleaf)
+- [htmx](htmx)
