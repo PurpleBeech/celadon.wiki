@@ -1,12 +1,12 @@
 # Celadon
 
-Another reminder application written in Java.
+A reminder application written in Java.
 
-The goal of writing the application is to learn about the following web technologies:
+The goal of writing the application is to explore the following web technologies:
 
 * Jakarta MVC
 * Thymeleaf
-* html
+* htmx
 
 ## Resources
 
