@@ -8,10 +8,6 @@ The goal of writing the application is to explore the following web technologies
 * Thymeleaf
 * htmx
 
-### Thymeleaf
-
-- https://www.thymeleaf.org
-
 ### htmx
 
 - https://htmx.org/
