@@ -1,3 +1,3 @@
-* Jakarta MVC
+* [Jakarta MVC](Jakarta MVC)
 * Thymeleaf
 * </> html
