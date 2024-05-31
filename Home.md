@@ -8,13 +8,6 @@ The goal of writing the application is to explore the following web technologies
 * Thymeleaf
 * htmx
 
-## Resources
-
-### Jakarta MVC
-
-- https://jakarta.ee/specifications/mvc/
-- https://www.mvc-spec.org
-
 ### Thymeleaf
 
 - https://www.thymeleaf.org
